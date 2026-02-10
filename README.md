@@ -133,8 +133,6 @@ Following Docker Compose specification:
 
 ## Get it
 
-**$29** — one-time purchase, standalone macOS/Linux/Windows binary.
-
 👉 [Download on Gumroad](https://ecent.gumroad.com/l/dkwwhf)
 
 ---
