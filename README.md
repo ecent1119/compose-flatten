@@ -131,6 +131,18 @@ Following Docker Compose specification:
 
 ---
 
+## Common problems this solves
+
+- "docker compose config output"
+- "merge docker compose override files"
+- "see effective docker compose configuration"
+- "docker compose extends resolution"
+- "flatten docker compose files into one"
+- "debug docker compose override"
+- "docker compose profile merge"
+
+---
+
 ## Get it
 
 👉 [Download on Gumroad](https://ecent.gumroad.com/l/dkwwhf)
@@ -145,6 +157,10 @@ Following Docker Compose specification:
 | **[compose-diff](https://github.com/ecent119/compose-diff)** | Compare compose files |
 | **[compose-prune](https://github.com/ecent119/compose-prune)** | Remove unused resources |
 | **[envmerge](https://github.com/ecent119/envmerge)** | Resolve environment variables |
+
+---
+
+If this tool saved you time, consider starring the repo.
 
 ---
 
