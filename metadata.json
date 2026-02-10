@@ -1,0 +1,22 @@
+{
+  "name": "compose-flatten",
+  "display_name": "Compose Flatten",
+  "tagline": "Effective Compose Resolver",
+  "description": "Merge base and override compose files into a single effective configuration.",
+  "version": "1.0.0",
+  "price_usd": 29,
+  "gumroad_url": "https://ecent.gumroad.com/l/dkwwhf",
+  "category": "utility",
+  "tags": ["docker", "compose", "merge", "override", "resolution"],
+  "features": [
+    "Multi-file merge support",
+    "Extends resolution",
+    "Deep merge with override rules",
+    "Clean YAML output",
+    "Validation of merged result"
+  ],
+  "platforms": ["darwin-amd64", "darwin-arm64", "linux-amd64", "linux-arm64", "windows-amd64"],
+  "repository": "https://github.com/ecent119/compose-flatten",
+  "commands": ["merge"],
+  "related": ["compose-diff", "compose-prune", "envmerge", "stackgen"]
+}
