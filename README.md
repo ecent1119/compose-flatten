@@ -23,6 +23,15 @@ See your effective Docker Compose configuration after all merges.
 
 ---
 
+## New in v2.0
+
+- **Origin tracking** — shows which file each value came from
+- **Profile support** — filter by active compose profiles
+- **Merge reports** — detailed log of all merge actions
+- **Stable ordering** — deterministic output for reliable diffs
+
+---
+
 ## Example
 
 Given these files:
